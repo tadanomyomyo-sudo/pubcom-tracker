@@ -1,5 +1,54 @@
 [
   {
+    "id": "185001521",
+    "title": "「教育情報セキュリティポリシーに関するガイドライン」（改訂案）に関する意見募集の実施について",
+    "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001521&Mode=0",
+    "category": "教育",
+    "deadline": "2027/01/07 23:59",
+    "contact": "初等中等教育局参事官(デジタル学習基盤担当)付教育DX推進室校務データ連携企画係(内線3263）",
+    "matched_criteria": [
+      9
+    ],
+    "error": "403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=185001521&Mode=0"
+  },
+  {
+    "id": "095261040",
+    "title": "経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律施行令の一部を改正する政令案（法第７条関係）に関する御意見の募集について",
+    "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261040&Mode=0",
+    "category": "国民生活の安全・安心の確保",
+    "deadline": "2027/01/24 00:00",
+    "contact": "内閣府政策統括官（経済安保担当）",
+    "matched_criteria": [
+      2
+    ],
+    "error": "403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=095261040&Mode=0"
+  },
+  {
+    "id": "155261041",
+    "title": "「安定的な国際海上輸送を確保するための造船業の基盤整備に向けた方策について」（案）（交通政策審議会海事分科会答申（案））に対する意見募集について",
+    "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261041&Mode=0",
+    "category": "海運",
+    "deadline": "2027/01/07 23:59",
+    "contact": "国土交通省海事局船舶産業課",
+    "matched_criteria": [
+      2
+    ],
+    "error": "403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=155261041&Mode=0"
+  },
+  {
+    "id": "155261042",
+    "title": "「安定的な国際海上輸送の確保に向けた方策について」（案）（交通政策審議会海事分科会答申（案））に対する意見募集について",
+    "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261042&Mode=0",
+    "category": "海運",
+    "deadline": "2027/01/07 23:59",
+    "contact": "国土交通省海事局外航課",
+    "matched_criteria": [
+      2,
+      8
+    ],
+    "error": "403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=155261042&Mode=0"
+  },
+  {
     "id": "095261030",
     "title": "経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律施行令の一部を改正する政令案に関する御意見の募集について",
     "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261030&Mode=0",
